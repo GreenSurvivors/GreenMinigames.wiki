@@ -2,7 +2,7 @@ To change the command which is riggered by the node or region doubble click the 
 
 You can simply use placeholders for specific values:
 
-{player} - players name
+{player} - players name \n
 {dispplayer} - players displayname
 {px} - players x position
 {py} - players y position
